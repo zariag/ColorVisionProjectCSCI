@@ -2,15 +2,15 @@
 
 ## Description
 
-**version 1.0**
+**version 2.0**
 
-My program will ask the user to pick colors from a provided list, and it will evaluate if the colors can 
+My program will ask the user to input 3 RGB values, and it will evaluate if the colors can 
 be differentiated by people with Tritanopia and Deuteranopia.
 
 
 ## Developer
 
-Zaria Gentry
+Zaria G.
 
 ## Example
 
@@ -25,39 +25,87 @@ Here is an example of the program running:
 
 ```
 Please enter your name: 
-Zaria Gentry
-Hello, Zaria Gentry! Welcome to my Color Vision Project.
+random name
+Hello, random name! Welcome to my Color Vision Project.
 Would you like to read the background information on my project? (y/n): y
 --------------------------------------------------------------
 The two types of color blindnesses that my project will cover are Tritanopia and Deuteranopia. Tritanopia is a blue-yellow color vision deficiancy. People with this color blindness tend to confuse blue from green, purple from red, and yellow from pink. Deuteranopia is a red-green color vision deficiency. They tend to confuse green and red, blue and purple, orange and yellow-green, green and brown or tan, pink and gray.
-In my code I will help those with Tritanopia or Deuteranopia color blindnesses know if the colors they pick from a provided list can be percieved.
-
-Keep in mind that I am very new to coding so my program might have a few mistakes (if it says it does not work once in the output, go with that answer). If you'd like to give me advice, please feel free to do so.
+In my code I will help those with Tritanopia or Deuteranopia color blindnesses know if the RGB values they input can be percieved.
 --------------------------------------------------------------
-Pick 2 colors from the list. Please do not pick the same color twice. (Correct Example: First: 2  Second: 9)(Incorrect Example: First: 2  Second: 2):
-1. Black 
-2. White 
-3. Red 
-4. Brown 
-5. Blue 
-6. Yellow 
-7. Gray 
-8. Orange 
-9. Purple 
-10. Green 
-11. Teal 
-12. Pink
+Enter the RGB value of the first color one by one. Example: R: 200 G: 50 G: 139
+R: 156
 
-First: 2
-Second: 1
+G: 22
 
-This color combo would work great for people with Tritanopia. 
-This color combo would work great for people with Deuteranopia.
+B: 89
 
-Would you like to input another set of colors to compare? (y/n): n
+Enter the RGB value of the second color one by one. Example: R: 200 G: 50 G: 139
+R: 167
 
-Thank you for using my program!!!
-Would you like to rate it? (y/n): y
-Rate 1-5: 4
-I am glad you enjoyed my program!! Thank you for your time and your positive rating :)
+G: 27
+
+B: 199
+
+Enter the RGB value of the third color one by one. Example: R: 200 G: 50 G: 139
+R: 58
+
+G: 90
+
+B: 36
+
+Do you need to correct any of your inputed RGB values? (y/n): y
+Which RGB value would you like to re-input? 1. first RGB value, 2. second RGB value, 3. third RGB value, 4. all
+2
+Enter the RGB value of the second color one by one. Example: R: 200 G: 50 G: 139
+R: 67
+
+G: 188
+
+B: 200
+
+Your new color 2 RGB value is 67 188 200 
+Color 1 and color 2 work fine for people with Tritanopia.
+Color 1 and 2 would not work well for people with Deuteranopia. Try making the green value of the second color < 100.
+Color 1 and color 3 work fine for people with Tritanopia.
+Color 1 and color 3 work fine for people with Deuteranopia
+Color 2 and color 3 work fine for people with Tritanopia.
+Color 2 and color 3 work fine for people with Deuteranopia
+
+Would you like to compare more colors? (y/n): y
+Enter the RGB value of the first color one by one. Example: R: 200 G: 50 G: 139
+R: 27
+
+G: 345
+Invalid. Please try again: 45
+
+B: 26
+
+Enter the RGB value of the second color one by one. Example: R: 200 G: 50 G: 139
+R: 89 
+
+G: 188
+
+B: 222
+
+Enter the RGB value of the third color one by one. Example: R: 200 G: 50 G: 139
+R: 155
+
+G: 87
+
+B: 207
+
+Do you need to correct any of your inputed RGB values? (y/n): n
+Color 1 and color 2 work fine for people with Tritanopia.
+Color 1 and color 2 work fine for people with Deuteranopia
+Color 1 and color 3 work fine for people with Tritanopia.
+Color 1 and color 3 work fine for people with Deuteranopia
+Color 2 and color 3 work fine for people with Tritanopia.
+Color 2 and 3 would not work well for people with Deuteranopia. Try making the green value of the second color < 100.
+
+Would you like to compare more colors? (y/n): n
+
+Would you like to rate my program? (y/n): y
+Rate 1-5: 2
+I am sorry you did not enjoy my program. Please give me advice on what I could do better.
+I rated it a 2 to test if the user's input would go into the usrAdvice file
 ```
