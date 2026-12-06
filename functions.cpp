@@ -92,7 +92,7 @@ string rating(char yOn, string opinion[2], int numrate){
 }// end of rating function
 
 // invalid RGB value input function
-int invalid(int inv, vector<int> &wrong){
+int invalid(int &inv, vector<int> &wrong){
      
   while(inv > 255 || inv < 0){
     cout << "Invalid. Please try again: "; 
@@ -113,263 +113,263 @@ char yesno(char yn){
       cin >> yn;
     }// end of invalid input while loop
 
-  return ' ';
+  return yn;
 }// end of yesno function
 
-//function that asks for color 1
-string askColor1 (vector<int> &c11, int &rgb11){
+// //function that asks for color 1
+// string askColor1 (vector<int> &c11, int &rgb11){
 
-  cout << "Enter the RGB value of the first color one by one. Example: R: 200 G: 50 G: 139" << endl;
-  cout << "R: ";
-  cin >> rgb11;
-  invalid(rgb11, c11);
-  cout << endl;
-  cout << "G: ";
-  cin >> rgb11;
-  invalid(rgb11, c11);
-  cout << endl;
-  cout << "B: ";
-  cin >> rgb11;
-  invalid(rgb11, c11);
-  cout << endl;
+//   cout << "Enter the RGB value of the first color one by one. Example: R: 200 G: 50 G: 139" << endl;
+//   cout << "R: ";
+//   cin >> rgb11;
+//   invalid(rgb11, c11);
+//   cout << endl;
+//   cout << "G: ";
+//   cin >> rgb11;
+//   invalid(rgb11, c11);
+//   cout << endl;
+//   cout << "B: ";
+//   cin >> rgb11;
+//   invalid(rgb11, c11);
+//   cout << endl;
 
-  return " ";  
-}//end of askColor1
+//   return " ";  
+// }//end of askColor1
 
-//function that asks for color 2
-string askColor2 (vector<int> &c22, int &rgb22){
+// //function that asks for color 2
+// string askColor2 (vector<int> &c22, int &rgb22){
 
-  cout << "Enter the RGB value of the second color one by one. Example: R: 200 G: 50 G: 139" << endl;
-  cout << "R: ";
-  cin >> rgb22;
-  invalid(rgb22, c22);
-  cout << endl;
-  cout << "G: ";
-  cin >> rgb22;
-  invalid(rgb22, c22);
-  cout << endl;
-  cout << "B: ";
-  cin >> rgb22;
-  invalid(rgb22, c22);
-  cout << endl;
+//   cout << "Enter the RGB value of the second color one by one. Example: R: 200 G: 50 G: 139" << endl;
+//   cout << "R: ";
+//   cin >> rgb22;
+//   invalid(rgb22, c22);
+//   cout << endl;
+//   cout << "G: ";
+//   cin >> rgb22;
+//   invalid(rgb22, c22);
+//   cout << endl;
+//   cout << "B: ";
+//   cin >> rgb22;
+//   invalid(rgb22, c22);
+//   cout << endl;
 
-  return " ";  
-}//end of askColor2
+//   return " ";  
+// }//end of askColor2
 
-//function that asks for color 3
-string askColor3 (vector<int> &c33, int &rgb33){
+// //function that asks for color 3
+// string askColor3 (vector<int> &c33, int &rgb33){
 
-  cout << "Enter the RGB value of the third color one by one. Example: R: 200 G: 50 G: 139" << endl;
-  cout << "R: ";
-  cin >> rgb33;
-  invalid(rgb33, c33);
-  cout << endl;
-  cout << "G: ";
-  cin >> rgb33;
-  invalid(rgb33, c33);
-  cout << endl;
-  cout << "B: ";
-  cin >> rgb33;
-  invalid(rgb33, c33);
-  cout << endl;
+//   cout << "Enter the RGB value of the third color one by one. Example: R: 200 G: 50 G: 139" << endl;
+//   cout << "R: ";
+//   cin >> rgb33;
+//   invalid(rgb33, c33);
+//   cout << endl;
+//   cout << "G: ";
+//   cin >> rgb33;
+//   invalid(rgb33, c33);
+//   cout << endl;
+//   cout << "B: ";
+//   cin >> rgb33;
+//   invalid(rgb33, c33);
+//   cout << endl;
 
-  return " ";  
-}//end of askColor3
+//   return " ";  
+// }//end of askColor3
 
 
-//color analysis function
-string analysis(vector<int> c1, vector<int> c2, vector <int> c3, int rgb1, int rgb2, int rgb3){
+// //color analysis function
+// string analysis(vector<int> c1, vector<int> c2, vector <int> c3, int rgb1, int rgb2, int rgb3){
 
-  char wrongIn = ' ';
-  int retry = 0;
+//   char wrongIn = ' ';
+//   int retry = 0;
 
-  //color 1
-  askColor1(c1,rgb1);  
-  //color 2
-  askColor2(c2, rgb2);     
-  //color 3
-  askColor3(c3, rgb3);
+//   //color 1
+//   askColor1(c1,rgb1);  
+//   //color 2
+//   askColor2(c2, rgb2);     
+//   //color 3
+//   askColor3(c3, rgb3);
 
-  cout << "Do you need to correct any of your inputed RGB values? (y/n): ";
-  cin >> wrongIn;
-  yesno(wrongIn);
+//   cout << "Do you need to correct any of your inputed RGB values? (y/n): ";
+//   cin >> wrongIn;
+//   yesno(wrongIn);
 
-  if (wrongIn == 'Y' || wrongIn == 'y'){
-    cout << "Which RGB value would you like to re-input? 1. first RGB value, 2. second RGB value, 3. third RGB value, 4. all" << endl;
-    cin >> retry;
-      while ( retry < 1 || retry > 4){
-        cout << "Invalid. Please try again: ";
-          cin >> retry;
-      } // end of while
-      switch (retry){
-        case 1: 
-            c1.clear();         
-          // for (int i = 0; i < 3; i++){
-          //   c1.pop_back();
-          // } // end of for loop
+//   if (wrongIn == 'Y' || wrongIn == 'y'){
+//     cout << "Which RGB value would you like to re-input? 1. first RGB value, 2. second RGB value, 3. third RGB value, 4. all" << endl;
+//     cin >> retry;
+//       while ( retry < 1 || retry > 4){
+//         cout << "Invalid. Please try again: ";
+//           cin >> retry;
+//       } // end of while
+//       switch (retry){
+//         case 1: 
+//             c1.clear();         
+//           // for (int i = 0; i < 3; i++){
+//           //   c1.pop_back();
+//           // } // end of for loop
 
-          askColor1(c1, rgb1);
-          cout << "Your new color 1 RGB value is ";
+//           askColor1(c1, rgb1);
+//           cout << "Your new color 1 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c1[i] << " ";
-          } // end of for loop
-          cout << endl;
-        break;
+//           for (int i = 0; i < 3; i++){
+//             cout << c1[i] << " ";
+//           } // end of for loop
+//           cout << endl;
+//         break;
 
-        case 2:
-             c2.clear();       
-          // for (int i = 0; i < 3; i++){
-          //   c2.pop_back();
-          // }//  end of for loop
+//         case 2:
+//              c2.clear();       
+//           // for (int i = 0; i < 3; i++){
+//           //   c2.pop_back();
+//           // }//  end of for loop
 
-          askColor2(c2, rgb2);
-          cout << "Your new color 2 RGB value is ";
+//           askColor2(c2, rgb2);
+//           cout << "Your new color 2 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c2[i] << " ";
-          } // end of for loop
-          cout << endl;             
-        break;
+//           for (int i = 0; i < 3; i++){
+//             cout << c2[i] << " ";
+//           } // end of for loop
+//           cout << endl;             
+//         break;
 
-        case 3:
-               c3.clear();     
-          // for (int i = 0; i < 3; i++){
-          //   c3.pop_back();
-          // } // end of for loop
+//         case 3:
+//                c3.clear();     
+//           // for (int i = 0; i < 3; i++){
+//           //   c3.pop_back();
+//           // } // end of for loop
 
-          askColor3(c3, rgb3);
+//           askColor3(c3, rgb3);
 
-          cout << "Your new color 3 RGB value is ";
+//           cout << "Your new color 3 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c3[i] << " ";
-          } // end of for loop
-          cout << endl;
-        break;
+//           for (int i = 0; i < 3; i++){
+//             cout << c3[i] << " ";
+//           } // end of for loop
+//           cout << endl;
+//         break;
 
-        case 4:
+//         case 4:
           
-          c1.clear();      
-          askColor1(c1, rgb1);
+//           c1.clear();      
+//           askColor1(c1, rgb1);
 
-          cout << "Your new color 1 RGB value is ";
+//           cout << "Your new color 1 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c1[i] << " ";
-          } // end of for loop
+//           for (int i = 0; i < 3; i++){
+//             cout << c1[i] << " ";
+//           } // end of for loop
 
-          cout << endl;
-          c2.clear();
-          askColor2(c2, rgb2);
+//           cout << endl;
+//           c2.clear();
+//           askColor2(c2, rgb2);
 
-          cout << "Your new color 2 RGB value is ";
+//           cout << "Your new color 2 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c2[i] << " ";
-          } // enf of for loop
+//           for (int i = 0; i < 3; i++){
+//             cout << c2[i] << " ";
+//           } // enf of for loop
 
-          cout << endl;
-          c3.clear();
-          askColor3(c3, rgb3);
+//           cout << endl;
+//           c3.clear();
+//           askColor3(c3, rgb3);
 
-          cout << "Your new color 3 RGB value is ";
+//           cout << "Your new color 3 RGB value is ";
 
-          for (int i = 0; i < 3; i++){
-            cout << c3[i] << " ";
-          } // end of for loop
+//           for (int i = 0; i < 3; i++){
+//             cout << c3[i] << " ";
+//           } // end of for loop
 
-          cout << endl;
+//           cout << endl;
                         
-        break;
+//         break;
 
-      } // end of switch
+//       } // end of switch
 
-    }// end of if
+//     }// end of if
         
-//tritanopia color 1 and 2
-    if(((c1.at(0) > 100 && c1.at(1) > 100) && c2.at(2) > 100) ||((c2.at(0) > 100 && c2.at(1) > 100) && c1.at(2) > 100) ){
-      cout << "Color 1 and 2 would not work well for people with Tritanopia. ";
-      if (c2.at(2) > 100){
-        cout << "Try making the blue value of the second color < 100." << endl;
-      }// end of if
-      if (c1.at(2) > 100){
-        cout << "Try making the blue value of the first color < 100." << endl;
-      }
-    }// end of if color 1 and 2 
-    else{
-       cout << "Color 1 and color 2 work fine for people with Tritanopia." << endl;
-    }//end of else 
+// //tritanopia color 1 and 2
+//     if(((c1.at(0) > 100 && c1.at(1) > 100) && c2.at(2) > 100) ||((c2.at(0) > 100 && c2.at(1) > 100) && c1.at(2) > 100) ){
+//       cout << "Color 1 and 2 would not work well for people with Tritanopia. ";
+//       if (c2.at(2) > 100){
+//         cout << "Try making the blue value of the second color < 100." << endl;
+//       }// end of if
+//       if (c1.at(2) > 100){
+//         cout << "Try making the blue value of the first color < 100." << endl;
+//       }
+//     }// end of if color 1 and 2 
+//     else{
+//        cout << "Color 1 and color 2 work fine for people with Tritanopia." << endl;
+//     }//end of else 
 
-    // deut. color 1 and 2
-    if((c1.at(0) > 100 && c2.at(1) > 100) ||(c2.at(0) > 100 && c1.at(1) > 100) ){
-      cout << "Color 1 and 2 would not work well for people with Deuteranopia. ";
-      if (c2.at(1) > 100){
-        cout << "Try making the green value of the second color < 100." << endl;
-      }// end of if
-      if (c1.at(1) > 100){
-        cout << "Try making the green value of the first color < 100." << endl;
-      }
-    }// end of color 1 and 2 
-    else{
-       cout << "Color 1 and color 2 work fine for people with Deuteranopia" << endl;
-    }
+//     // deut. color 1 and 2
+//     if((c1.at(0) > 100 && c2.at(1) > 100) ||(c2.at(0) > 100 && c1.at(1) > 100) ){
+//       cout << "Color 1 and 2 would not work well for people with Deuteranopia. ";
+//       if (c2.at(1) > 100){
+//         cout << "Try making the green value of the second color < 100." << endl;
+//       }// end of if
+//       if (c1.at(1) > 100){
+//         cout << "Try making the green value of the first color < 100." << endl;
+//       }
+//     }// end of color 1 and 2 
+//     else{
+//        cout << "Color 1 and color 2 work fine for people with Deuteranopia" << endl;
+//     }
 
-    //trit color 1 and 3
-     if(((c1.at(0) > 100 && c1.at(1) > 100) && c3.at(2) > 100) ||((c3.at(0) > 100 && c3.at(1) > 100) && c1.at(2) > 100) ){
-      cout << "Color 1 and 3 would not work well for people with Tritanopia. ";
-      if (c3.at(2) > 100){
-        cout << "Try making the blue value of the third color < 100." << endl;
-      }// end of if
-      if (c1.at(2) > 100){
-        cout << "Try making the blue value of the first color < 100." << endl;
-      }
-    }// end of color 1 and 2 
-    else{
-       cout << "Color 1 and color 3 work fine for people with Tritanopia." << endl;
-    }
+//     //trit color 1 and 3
+//      if(((c1.at(0) > 100 && c1.at(1) > 100) && c3.at(2) > 100) ||((c3.at(0) > 100 && c3.at(1) > 100) && c1.at(2) > 100) ){
+//       cout << "Color 1 and 3 would not work well for people with Tritanopia. ";
+//       if (c3.at(2) > 100){
+//         cout << "Try making the blue value of the third color < 100." << endl;
+//       }// end of if
+//       if (c1.at(2) > 100){
+//         cout << "Try making the blue value of the first color < 100." << endl;
+//       }
+//     }// end of color 1 and 2 
+//     else{
+//        cout << "Color 1 and color 3 work fine for people with Tritanopia." << endl;
+//     }
 
-    // duert. color 1 and 3
-    if((c1.at(0) > 100 && c3.at(1) > 100) ||(c3.at(0) > 100 && c1.at(1) > 100) ){
-      cout << "Color 1 and 3 would not work well for people with Deuteranopia. ";
-      if (c3.at(1) > 100){
-        cout << "Try making the green value of the third color < 100." << endl;
-      }// end of if
-      if (c1.at(1) > 100){
-        cout << "Try making the green value of the first color < 100." << endl;
-      }
-    }// end of color 1 and 3
-    else{
-       cout << "Color 1 and color 3 work fine for people with Deuteranopia" << endl;
-    }
+//     // duert. color 1 and 3
+//     if((c1.at(0) > 100 && c3.at(1) > 100) ||(c3.at(0) > 100 && c1.at(1) > 100) ){
+//       cout << "Color 1 and 3 would not work well for people with Deuteranopia. ";
+//       if (c3.at(1) > 100){
+//         cout << "Try making the green value of the third color < 100." << endl;
+//       }// end of if
+//       if (c1.at(1) > 100){
+//         cout << "Try making the green value of the first color < 100." << endl;
+//       }
+//     }// end of color 1 and 3
+//     else{
+//        cout << "Color 1 and color 3 work fine for people with Deuteranopia" << endl;
+//     }
 
-    // trit color 2 and 3
-    if(((c2.at(0) > 100 && c2.at(1) > 100) && c3.at(2) > 100) ||((c3.at(0) > 100 && c3.at(1) > 100) && c2.at(2) > 100) ){
-      cout << "Color 2 and 3 would not work well for people with Tritanopia. ";
-      if (c3.at(2) > 100){
-        cout << "Try making the blue value of the third color < 100." << endl;
-      }// end of if
-      if (c2.at(2) > 100){
-        cout << "Try making the blue value of the second color < 100." << endl;
-      }
-    }// end of color 2 and 3 
-    else{
-       cout << "Color 2 and color 3 work fine for people with Tritanopia." << endl;
-    }
+//     // trit color 2 and 3
+//     if(((c2.at(0) > 100 && c2.at(1) > 100) && c3.at(2) > 100) ||((c3.at(0) > 100 && c3.at(1) > 100) && c2.at(2) > 100) ){
+//       cout << "Color 2 and 3 would not work well for people with Tritanopia. ";
+//       if (c3.at(2) > 100){
+//         cout << "Try making the blue value of the third color < 100." << endl;
+//       }// end of if
+//       if (c2.at(2) > 100){
+//         cout << "Try making the blue value of the second color < 100." << endl;
+//       }
+//     }// end of color 2 and 3 
+//     else{
+//        cout << "Color 2 and color 3 work fine for people with Tritanopia." << endl;
+//     }
 
-    // duetr. color 2 and 3
-    if((c2.at(0) > 100 && c3.at(1) > 100) ||(c3.at(0) > 100 && c2.at(1) > 100) ){
-      cout << "Color 2 and 3 would not work well for people with Deuteranopia. ";
-      if (c3.at(1) > 100){
-        cout << "Try making the green value of the third color < 100." << endl;
-      }// end of if
-      if (c2.at(1) > 100){
-        cout << "Try making the green value of the second color < 100." << endl;
-      }
-    }// end of color 1 and 2 
-    else{
-       cout << "Color 2 and color 3 work fine for people with Deuteranopia" << endl;
-    }
+//     // duetr. color 2 and 3
+//     if((c2.at(0) > 100 && c3.at(1) > 100) ||(c3.at(0) > 100 && c2.at(1) > 100) ){
+//       cout << "Color 2 and 3 would not work well for people with Deuteranopia. ";
+//       if (c3.at(1) > 100){
+//         cout << "Try making the green value of the third color < 100." << endl;
+//       }// end of if
+//       if (c2.at(1) > 100){
+//         cout << "Try making the green value of the second color < 100." << endl;
+//       }
+//     }// end of color 1 and 2 
+//     else{
+//        cout << "Color 2 and color 3 work fine for people with Deuteranopia" << endl;
+//     }
 
-    return " ";
-}// end of analysis function
+//     return " ";
+// }// end of analysis function
