@@ -34,8 +34,8 @@ int main(){
    
   while(goAgain){
 
-    askRGB function;
-    function.analysis();
+    askRGB function; //creates the instance
+    function.analysis(); // runs the analysis function from the class
     cout << endl;
     cout << "Would you like to compare more colors? (y/n): ";
     cin >> skipIntro;
@@ -45,7 +45,7 @@ int main(){
     }//end of invalid input while loop
 
     if(skipIntro == 'y' || skipIntro == 'Y'){
-      function.clearVecs();
+      function.clearVecs(); //runs the clear vectors function from th class
     }
     else if (skipIntro == 'n' || skipIntro == 'N'){
       goAgain = false;

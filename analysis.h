@@ -11,7 +11,7 @@ using namespace std;
 class askRGB{
 
   private:
-
+  //variables
   int rgb1;
   int rgb2;
   int rgb3;
